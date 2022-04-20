@@ -11,5 +11,7 @@ GLTF（FBX変換）<br>
 ⭕️ .gltf［43MB］ 頂点［2034648］ポリゴン［678216]<br>
 <br>
 ・GLBモデルはそのまま表示出来なかったためGLTF変換<br>
-・OBJ→GLTFモデル(4MB程度)は表示出来ず（変換ミス？）
+・OBJ→GLTFモデル(4MB程度)は表示出来ず（変換ミス？）<br>
+<br>
+https://www.cgtrader.com
 
