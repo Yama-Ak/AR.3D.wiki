@@ -12,8 +12,7 @@ GLTF（FBX変換）<br>
 <br>
 ・GLBモデルはそのまま表示出来なかったためGLTF変換<br>
 ・OBJ→GLTFモデル(4MB程度)は表示出来ず（変換ミス？）<br>
-<br>
-モデルサイズが100MB(bin含)を超えるとクラッシュする？<br>
+・モデルサイズが100MB(bin含)を超えるとクラッシュする？<br>
 <br>
 https://www.cgtrader.com
 
